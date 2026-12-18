@@ -1,0 +1,23 @@
+# secrets and local data: never commit these
+.env
+*.env
+!.env.example
+backend/data/
+
+# environments and build output
+.venv/
+node_modules/
+dist/
+__pycache__/
+*.pyc
+*.log
+*.stackdump
+
+# editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# archives made for sharing
+*.zip

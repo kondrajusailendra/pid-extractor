@@ -1,0 +1,18 @@
+{
+  "drawing": "sample_pid.pdf",
+  "instruments": [
+    {"tag": "PIT-30101", "bbox": [0, 0, 0, 0]}
+  ],
+  "valves": [
+    {"tag": "SDV-30101"}
+  ],
+  "lines": [
+    {"number": "28\"-PT-20-30101-BC01"}
+  ],
+  "equipment": [
+    {"tag": "20VA301"}
+  ],
+  "tables": [
+    {"title": "Equipment data", "rows": [["20VA301", "HP separator"]]}
+  ]
+}

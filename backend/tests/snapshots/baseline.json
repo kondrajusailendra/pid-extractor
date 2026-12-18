@@ -1,0 +1,2061 @@
+{
+ "instruments": [
+  {
+   "id": "S001",
+   "tag": "PIT-30271",
+   "function_letters": "PIT",
+   "loop_number": "30271",
+   "symbol": "circle",
+   "status": "auto",
+   "bbox": [
+    1849.4,
+    315.49,
+    1887.46,
+    353.56
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S002",
+   "tag": "PIT-30215",
+   "function_letters": "PIT",
+   "loop_number": "30215",
+   "symbol": "circle",
+   "status": "manual",
+   "bbox": [
+    1939.04,
+    315.49,
+    1977.11,
+    353.56
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.5
+  },
+  {
+   "id": "S003",
+   "tag": "PIT-30116",
+   "function_letters": "PIT",
+   "loop_number": "30116",
+   "symbol": "circle",
+   "status": "manual",
+   "bbox": [
+    1980.77,
+    315.49,
+    2018.84,
+    353.56
+   ],
+   "evidence_decision": "conflict",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S004",
+   "tag": "PIT-30419",
+   "function_letters": "PIT",
+   "loop_number": "30419",
+   "symbol": "square+circle",
+   "status": "auto",
+   "bbox": [
+    1100.83,
+    338.32,
+    1138.94,
+    376.42
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S005",
+   "tag": "PIT-30176",
+   "function_letters": "PIT",
+   "loop_number": "30176",
+   "symbol": "square+circle",
+   "status": "auto",
+   "bbox": [
+    1146.25,
+    338.32,
+    1184.35,
+    376.42
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S006",
+   "tag": "PIT-30264",
+   "function_letters": "PIT",
+   "loop_number": "30264",
+   "symbol": "square+diamond",
+   "status": "manual",
+   "bbox": [
+    1010.11,
+    383.63,
+    1048.21,
+    421.73
+   ],
+   "evidence_decision": "conflict",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S008",
+   "tag": "PIT-30456",
+   "function_letters": "PIT",
+   "loop_number": "30456",
+   "symbol": "diamond",
+   "status": "manual",
+   "bbox": [
+    1126.61,
+    385.92,
+    1160.14,
+    419.44
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S009",
+   "tag": "PIT-30154",
+   "function_letters": "PIT",
+   "loop_number": "30154",
+   "symbol": "square+circle",
+   "status": "manual",
+   "bbox": [
+    1676.27,
+    377.9,
+    1714.37,
+    416.0
+   ],
+   "evidence_decision": "conflict",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S010",
+   "tag": "PIT-30019",
+   "function_letters": "PIT",
+   "loop_number": "30019",
+   "symbol": "square+circle",
+   "status": "auto",
+   "bbox": [
+    2010.77,
+    406.37,
+    2048.88,
+    444.47
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S011",
+   "tag": "PIT-30405",
+   "function_letters": "PIT",
+   "loop_number": "30405",
+   "symbol": "circle",
+   "status": "manual",
+   "bbox": [
+    2084.6,
+    406.37,
+    2122.67,
+    444.44
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.5
+  },
+  {
+   "id": "S012",
+   "tag": "PIT-30151",
+   "function_letters": "PIT",
+   "loop_number": "30151",
+   "symbol": "square+diamond",
+   "status": "auto",
+   "bbox": [
+    1055.41,
+    429.03,
+    1093.52,
+    467.13
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S013",
+   "tag": "PIT-30146",
+   "function_letters": "PIT",
+   "loop_number": "30146",
+   "symbol": "square+diamond",
+   "status": "manual",
+   "bbox": [
+    1100.83,
+    429.03,
+    1138.94,
+    467.13
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S014",
+   "tag": "PIT-30376",
+   "function_letters": "PIT",
+   "loop_number": "30376",
+   "symbol": "circle",
+   "status": "auto",
+   "bbox": [
+    1904.19,
+    427.18,
+    1923.21,
+    446.2
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S015",
+   "tag": "PIT-30156",
+   "function_letters": "PIT",
+   "loop_number": "30156",
+   "symbol": "diamond",
+   "status": "review",
+   "bbox": [
+    1143.47,
+    431.31,
+    1177.0,
+    464.84
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S017",
+   "tag": "PIT-30017",
+   "function_letters": "PIT",
+   "loop_number": "30017",
+   "symbol": "circle",
+   "status": "auto",
+   "bbox": [
+    1561.13,
+    459.54,
+    1580.15,
+    478.56
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S018",
+   "tag": "PIT-30453",
+   "function_letters": "PIT",
+   "loop_number": "30453",
+   "symbol": "circle",
+   "status": "auto",
+   "bbox": [
+    1676.3,
+    457.41,
+    1714.37,
+    495.48
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S019",
+   "tag": "PIT-30162",
+   "function_letters": "PIT",
+   "loop_number": "30162",
+   "symbol": "circle",
+   "status": "auto",
+   "bbox": [
+    1100.87,
+    508.45,
+    1138.93,
+    546.52
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S020",
+   "tag": "PIT-30449",
+   "function_letters": "PIT",
+   "loop_number": "30449",
+   "symbol": "circle",
+   "status": "auto",
+   "bbox": [
+    1177.4,
+    508.45,
+    1215.47,
+    546.52
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S021",
+   "tag": "PIT-30171",
+   "function_letters": "PIT",
+   "loop_number": "30171",
+   "symbol": "circle",
+   "status": "auto",
+   "bbox": [
+    1634.53,
+    522.19,
+    1653.55,
+    541.21
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S022",
+   "tag": "PIT-30416",
+   "function_letters": "PIT",
+   "loop_number": "30416",
+   "symbol": "circle",
+   "status": "auto",
+   "bbox": [
+    1741.7,
+    528.59,
+    1760.72,
+    547.61
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S023",
+   "tag": "PIT-30309",
+   "function_letters": "PIT",
+   "loop_number": "30309",
+   "symbol": "circle",
+   "status": "auto",
+   "bbox": [
+    2070.01,
+    517.98,
+    2089.03,
+    537.0
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S024",
+   "tag": "PIT-30119",
+   "function_letters": "PIT",
+   "loop_number": "30119",
+   "symbol": "circle",
+   "status": "auto",
+   "bbox": [
+    1264.66,
+    534.91,
+    1283.68,
+    553.93
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S025",
+   "tag": "PIT-30105",
+   "function_letters": "PIT",
+   "loop_number": "30105",
+   "symbol": "circle",
+   "status": "manual",
+   "bbox": [
+    1446.1,
+    534.91,
+    1465.12,
+    553.93
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.5
+  },
+  {
+   "id": "S026",
+   "tag": "PIT-30195",
+   "function_letters": "PIT",
+   "loop_number": "30195",
+   "symbol": "diamond",
+   "status": "manual",
+   "bbox": [
+    947.07,
+    585.15,
+    980.6,
+    618.67
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.5
+  },
+  {
+   "id": "S027",
+   "tag": "PIT-30186",
+   "function_letters": "PIT",
+   "loop_number": "30186",
+   "symbol": "diamond",
+   "status": "manual",
+   "bbox": [
+    984.0,
+    585.15,
+    1017.53,
+    618.67
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S028",
+   "tag": "PIT-30283",
+   "function_letters": "PIT",
+   "loop_number": "30283",
+   "symbol": "diamond",
+   "status": "review",
+   "bbox": [
+    947.07,
+    622.07,
+    980.6,
+    655.6
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S029",
+   "tag": "PIT-30356",
+   "function_letters": "PIT",
+   "loop_number": "30356",
+   "symbol": "circle",
+   "status": "auto",
+   "bbox": [
+    1920.09,
+    610.53,
+    1958.15,
+    648.6
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S031",
+   "tag": "PIT-30371",
+   "function_letters": "PIT",
+   "loop_number": "30371",
+   "symbol": "circle",
+   "status": "auto",
+   "bbox": [
+    900.48,
+    633.19,
+    938.54,
+    671.26
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S032",
+   "tag": "PIT-30432",
+   "function_letters": "PIT",
+   "loop_number": "30432",
+   "symbol": "circle",
+   "status": "manual",
+   "bbox": [
+    990.12,
+    633.19,
+    1028.18,
+    671.26
+   ],
+   "evidence_decision": "conflict",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S033",
+   "tag": "PIT-30282",
+   "function_letters": "PIT",
+   "loop_number": "30282",
+   "symbol": "square+circle",
+   "status": "auto",
+   "bbox": [
+    2050.59,
+    633.27,
+    2088.69,
+    671.37
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S034",
+   "tag": "PIT-30146",
+   "function_letters": "PIT",
+   "loop_number": "30146",
+   "symbol": "circle",
+   "status": "manual",
+   "bbox": [
+    806.96,
+    659.73,
+    825.98,
+    678.75
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S035",
+   "tag": "PIT-30081",
+   "function_letters": "PIT",
+   "loop_number": "30081",
+   "symbol": "circle",
+   "status": "auto",
+   "bbox": [
+    1920.09,
+    689.87,
+    1958.15,
+    727.94
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S036",
+   "tag": "PIT-30253",
+   "function_letters": "PIT",
+   "loop_number": "30253",
+   "symbol": "square+diamond",
+   "status": "auto",
+   "bbox": [
+    2050.59,
+    678.58,
+    2088.69,
+    716.69
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S038",
+   "tag": "PIT-30233",
+   "function_letters": "PIT",
+   "loop_number": "30233",
+   "symbol": "square+diamond",
+   "status": "auto",
+   "bbox": [
+    944.78,
+    767.02,
+    982.89,
+    805.12
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S039",
+   "tag": "PIT-30179",
+   "function_letters": "PIT",
+   "loop_number": "30179",
+   "symbol": "circle",
+   "status": "auto",
+   "bbox": [
+    1920.09,
+    769.38,
+    1958.15,
+    807.45
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S040",
+   "tag": "PIT-30363",
+   "function_letters": "PIT",
+   "loop_number": "30363",
+   "symbol": "square+diamond",
+   "status": "auto",
+   "bbox": [
+    2005.17,
+    769.38,
+    2043.27,
+    807.48
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S041",
+   "tag": "PIT-30168",
+   "function_letters": "PIT",
+   "loop_number": "30168",
+   "symbol": "diamond",
+   "status": "review",
+   "bbox": [
+    2047.81,
+    771.67,
+    2081.34,
+    805.19
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S042",
+   "tag": "PIT-30217",
+   "function_letters": "PIT",
+   "loop_number": "30217",
+   "symbol": "circle",
+   "status": "auto",
+   "bbox": [
+    387.37,
+    795.83,
+    406.39,
+    814.85
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S043",
+   "tag": "PIT-30263",
+   "function_letters": "PIT",
+   "loop_number": "30263",
+   "symbol": "square+diamond",
+   "status": "auto",
+   "bbox": [
+    2005.17,
+    814.69,
+    2043.27,
+    852.79
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S044",
+   "tag": "PIT-30125",
+   "function_letters": "PIT",
+   "loop_number": "30125",
+   "symbol": "diamond",
+   "status": "manual",
+   "bbox": [
+    2047.81,
+    816.98,
+    2081.34,
+    850.5
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.5
+  },
+  {
+   "id": "S045",
+   "tag": "PIT-30369",
+   "function_letters": "PIT",
+   "loop_number": "30369",
+   "symbol": "circle",
+   "status": "auto",
+   "bbox": [
+    1320.65,
+    859.76,
+    1339.67,
+    878.78
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S046",
+   "tag": "PIT-30014",
+   "function_letters": "PIT",
+   "loop_number": "30014",
+   "symbol": "circle",
+   "status": "auto",
+   "bbox": [
+    1366.54,
+    859.76,
+    1385.56,
+    878.78
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S047",
+   "tag": "PIT-30064",
+   "function_letters": "PIT",
+   "loop_number": "30064",
+   "symbol": "circle",
+   "status": "auto",
+   "bbox": [
+    1861.54,
+    859.68,
+    1880.56,
+    878.7
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S048",
+   "tag": "PIT-30118",
+   "function_letters": "PIT",
+   "loop_number": "30118",
+   "symbol": "circle",
+   "status": "auto",
+   "bbox": [
+    387.37,
+    892.27,
+    406.39,
+    911.29
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S049",
+   "tag": "PIT-30032",
+   "function_letters": "PIT",
+   "loop_number": "30032",
+   "symbol": "circle",
+   "status": "manual",
+   "bbox": [
+    1092.28,
+    894.03,
+    1130.35,
+    932.1
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S050",
+   "tag": "PIT-30458",
+   "function_letters": "PIT",
+   "loop_number": "30458",
+   "symbol": "circle",
+   "status": "auto",
+   "bbox": [
+    1183.0,
+    894.03,
+    1221.07,
+    932.1
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S051",
+   "tag": "PIT-30387",
+   "function_letters": "PIT",
+   "loop_number": "30387",
+   "symbol": "circle",
+   "status": "auto",
+   "bbox": [
+    1273.72,
+    894.03,
+    1311.79,
+    932.1
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S052",
+   "tag": "PIT-30413",
+   "function_letters": "PIT",
+   "loop_number": "30413",
+   "symbol": "circle",
+   "status": "auto",
+   "bbox": [
+    1506.19,
+    894.03,
+    1544.25,
+    932.1
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S053",
+   "tag": "PIT-30394",
+   "function_letters": "PIT",
+   "loop_number": "30394",
+   "symbol": "circle",
+   "status": "manual",
+   "bbox": [
+    1572.45,
+    899.43,
+    1591.47,
+    918.45
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S054",
+   "tag": "PIT-30488",
+   "function_letters": "PIT",
+   "loop_number": "30488",
+   "symbol": "square+circle",
+   "status": "auto",
+   "bbox": [
+    2050.59,
+    905.49,
+    2088.69,
+    943.59
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S055",
+   "tag": "PIT-30088",
+   "function_letters": "PIT",
+   "loop_number": "30088",
+   "symbol": "circle",
+   "status": "auto",
+   "bbox": [
+    387.37,
+    988.71,
+    406.39,
+    1007.73
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S056",
+   "tag": "PIT-30456",
+   "function_letters": "PIT",
+   "loop_number": "30456",
+   "symbol": "square+diamond",
+   "status": "manual",
+   "bbox": [
+    1137.67,
+    979.1,
+    1175.77,
+    1017.2
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S057",
+   "tag": "PIT-30027",
+   "function_letters": "PIT",
+   "loop_number": "30027",
+   "symbol": "square+diamond",
+   "status": "auto",
+   "bbox": [
+    1182.97,
+    979.1,
+    1221.07,
+    1017.2
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S058",
+   "tag": "PIT-30161",
+   "function_letters": "PIT",
+   "loop_number": "30161",
+   "symbol": "diamond",
+   "status": "manual",
+   "bbox": [
+    1225.61,
+    981.39,
+    1259.13,
+    1014.91
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S059",
+   "tag": "PIT-30198",
+   "function_letters": "PIT",
+   "loop_number": "30198",
+   "symbol": "square+circle",
+   "status": "manual",
+   "bbox": [
+    1506.15,
+    973.54,
+    1544.25,
+    1011.64
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S060",
+   "tag": "PIT-30495",
+   "function_letters": "PIT",
+   "loop_number": "30495",
+   "symbol": "square+circle",
+   "status": "manual",
+   "bbox": [
+    1982.4,
+    973.54,
+    2020.5,
+    1011.64
+   ],
+   "evidence_decision": "conflict",
+   "model_confidence": 0.5
+  },
+  {
+   "id": "S061",
+   "tag": "PIT-30247",
+   "function_letters": "PIT",
+   "loop_number": "30247",
+   "symbol": "diamond",
+   "status": "review",
+   "bbox": [
+    1803.25,
+    1004.88,
+    1836.78,
+    1038.4
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S062",
+   "tag": "PIT-30479",
+   "function_letters": "PIT",
+   "loop_number": "30479",
+   "symbol": "square+diamond",
+   "status": "auto",
+   "bbox": [
+    1092.25,
+    1024.41,
+    1130.35,
+    1062.51
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S063",
+   "tag": "PIT-30186",
+   "function_letters": "PIT",
+   "loop_number": "30186",
+   "symbol": "square+circle",
+   "status": "manual",
+   "bbox": [
+    1137.67,
+    1024.41,
+    1175.77,
+    1062.51
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S064",
+   "tag": "PIT-30444",
+   "function_letters": "PIT",
+   "loop_number": "30444",
+   "symbol": "diamond",
+   "status": "review",
+   "bbox": [
+    1208.75,
+    1026.7,
+    1242.28,
+    1060.23
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S065",
+   "tag": "PIT-30035",
+   "function_letters": "PIT",
+   "loop_number": "30035",
+   "symbol": "square+circle",
+   "status": "manual",
+   "bbox": [
+    1415.43,
+    1018.85,
+    1453.53,
+    1056.95
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.5
+  },
+  {
+   "id": "S066",
+   "tag": "PIT-30073",
+   "function_letters": "PIT",
+   "loop_number": "30073",
+   "symbol": "square+diamond",
+   "status": "auto",
+   "bbox": [
+    1551.57,
+    1018.85,
+    1589.67,
+    1056.95
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S067",
+   "tag": "PIT-30049",
+   "function_letters": "PIT",
+   "loop_number": "30049",
+   "symbol": "square+diamond",
+   "status": "auto",
+   "bbox": [
+    1596.87,
+    1018.85,
+    1634.97,
+    1056.95
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S068",
+   "tag": "PIT-30128",
+   "function_letters": "PIT",
+   "loop_number": "30128",
+   "symbol": "circle",
+   "status": "auto",
+   "bbox": [
+    1755.7,
+    1016.08,
+    1793.76,
+    1054.14
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S069",
+   "tag": "PIT-30182",
+   "function_letters": "PIT",
+   "loop_number": "30182",
+   "symbol": "circle",
+   "status": "auto",
+   "bbox": [
+    1845.34,
+    1016.08,
+    1883.41,
+    1054.14
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S070",
+   "tag": "PIT-30032",
+   "function_letters": "PIT",
+   "loop_number": "30032",
+   "symbol": "circle",
+   "status": "manual",
+   "bbox": [
+    1887.07,
+    1016.08,
+    1925.14,
+    1054.14
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S071",
+   "tag": "PIT-30323",
+   "function_letters": "PIT",
+   "loop_number": "30323",
+   "symbol": "circle",
+   "status": "auto",
+   "bbox": [
+    2116.86,
+    1036.89,
+    2135.88,
+    1055.91
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S073",
+   "tag": "PIT-30069",
+   "function_letters": "PIT",
+   "loop_number": "30069",
+   "symbol": "square+circle",
+   "status": "auto",
+   "bbox": [
+    1228.27,
+    1069.89,
+    1266.37,
+    1107.99
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S074",
+   "tag": "PIT-30336",
+   "function_letters": "PIT",
+   "loop_number": "30336",
+   "symbol": "square+diamond",
+   "status": "auto",
+   "bbox": [
+    1551.57,
+    1064.33,
+    1589.67,
+    1102.44
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S075",
+   "tag": "PIT-30337",
+   "function_letters": "PIT",
+   "loop_number": "30337",
+   "symbol": "circle",
+   "status": "auto",
+   "bbox": [
+    387.37,
+    1085.06,
+    406.39,
+    1104.08
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S076",
+   "tag": "PIT-30139",
+   "function_letters": "PIT",
+   "loop_number": "30139",
+   "symbol": "circle",
+   "status": "auto",
+   "bbox": [
+    1907.08,
+    1082.28,
+    1926.1,
+    1101.3
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S077",
+   "tag": "PIT-30191",
+   "function_letters": "PIT",
+   "loop_number": "30191",
+   "symbol": "circle",
+   "status": "auto",
+   "bbox": [
+    2088.52,
+    1082.28,
+    2107.54,
+    1101.3
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S078",
+   "tag": "PIT-30368",
+   "function_letters": "PIT",
+   "loop_number": "30368",
+   "symbol": "square+circle",
+   "status": "auto",
+   "bbox": [
+    1551.57,
+    1109.65,
+    1589.67,
+    1147.75
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S079",
+   "tag": "PIT-30154",
+   "function_letters": "PIT",
+   "loop_number": "30154",
+   "symbol": "square+circle",
+   "status": "manual",
+   "bbox": [
+    1681.99,
+    1109.65,
+    1720.09,
+    1147.75
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S080",
+   "tag": "PIT-30394",
+   "function_letters": "PIT",
+   "loop_number": "30394",
+   "symbol": "diamond",
+   "status": "manual",
+   "bbox": [
+    1417.53,
+    1146.63,
+    1451.06,
+    1180.15
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S081",
+   "tag": "PIT-30475",
+   "function_letters": "PIT",
+   "loop_number": "30475",
+   "symbol": "square+diamond",
+   "status": "manual",
+   "bbox": [
+    1800.96,
+    1149.91,
+    1839.06,
+    1188.01
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.5
+  },
+  {
+   "id": "S083",
+   "tag": "PIT-30198",
+   "function_letters": "PIT",
+   "loop_number": "30198",
+   "symbol": "circle",
+   "status": "manual",
+   "bbox": [
+    1469.35,
+    1157.74,
+    1507.42,
+    1195.81
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S084",
+   "tag": "PIT-30209",
+   "function_letters": "PIT",
+   "loop_number": "30209",
+   "symbol": "circle",
+   "status": "auto",
+   "bbox": [
+    1533.48,
+    1157.74,
+    1571.55,
+    1195.81
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S085",
+   "tag": "PIT-30188",
+   "function_letters": "PIT",
+   "loop_number": "30188",
+   "symbol": "circle",
+   "status": "auto",
+   "bbox": [
+    1575.21,
+    1157.74,
+    1613.28,
+    1195.81
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S086",
+   "tag": "PIT-30001",
+   "function_letters": "PIT",
+   "loop_number": "30001",
+   "symbol": "circle",
+   "status": "auto",
+   "bbox": [
+    1595.22,
+    1224.03,
+    1614.24,
+    1243.05
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S090",
+   "tag": "PIT-30161",
+   "function_letters": "PIT",
+   "loop_number": "30161",
+   "symbol": "circle",
+   "status": "manual",
+   "bbox": [
+    1480.06,
+    1341.78,
+    1499.08,
+    1360.8
+   ],
+   "evidence_decision": "geometry_only",
+   "model_confidence": 0.95
+  },
+  {
+   "id": "S091",
+   "tag": "PIT-30102",
+   "function_letters": "PIT",
+   "loop_number": "30102",
+   "symbol": "tile",
+   "status": "manual",
+   "bbox": [
+    45.0,
+    45.0,
+    63.0,
+    72.0
+   ],
+   "evidence_decision": "tile_only",
+   "model_confidence": 0.9
+  },
+  {
+   "id": "S092",
+   "tag": "PIT-30106",
+   "function_letters": "PIT",
+   "loop_number": "30106",
+   "symbol": "tile",
+   "status": "manual",
+   "bbox": [
+    367.32,
+    45.0,
+    385.32,
+    72.0
+   ],
+   "evidence_decision": "tile_only",
+   "model_confidence": 0.9
+  },
+  {
+   "id": "S093",
+   "tag": "PIT-30100",
+   "function_letters": "PIT",
+   "loop_number": "30100",
+   "symbol": "tile",
+   "status": "manual",
+   "bbox": [
+    689.64,
+    45.0,
+    707.64,
+    72.0
+   ],
+   "evidence_decision": "tile_only",
+   "model_confidence": 0.9
+  },
+  {
+   "id": "S094",
+   "tag": "PIT-30100",
+   "function_letters": "PIT",
+   "loop_number": "30100",
+   "symbol": "tile",
+   "status": "manual",
+   "bbox": [
+    1011.96,
+    45.0,
+    1029.96,
+    72.0
+   ],
+   "evidence_decision": "tile_only",
+   "model_confidence": 0.9
+  },
+  {
+   "id": "S095",
+   "tag": "PIT-30100",
+   "function_letters": "PIT",
+   "loop_number": "30100",
+   "symbol": "tile",
+   "status": "manual",
+   "bbox": [
+    1334.28,
+    45.0,
+    1352.28,
+    72.0
+   ],
+   "evidence_decision": "tile_only",
+   "model_confidence": 0.9
+  },
+  {
+   "id": "S096",
+   "tag": "PIT-30102",
+   "function_letters": "PIT",
+   "loop_number": "30102",
+   "symbol": "tile",
+   "status": "manual",
+   "bbox": [
+    1656.6,
+    45.0,
+    1674.6,
+    72.0
+   ],
+   "evidence_decision": "tile_only",
+   "model_confidence": 0.9
+  },
+  {
+   "id": "S097",
+   "tag": "PIT-30105",
+   "function_letters": "PIT",
+   "loop_number": "30105",
+   "symbol": "tile",
+   "status": "manual",
+   "bbox": [
+    1978.92,
+    45.0,
+    1996.92,
+    72.0
+   ],
+   "evidence_decision": "tile_only",
+   "model_confidence": 0.9
+  },
+  {
+   "id": "S098",
+   "tag": "PIT-30101",
+   "function_letters": "PIT",
+   "loop_number": "30101",
+   "symbol": "tile",
+   "status": "manual",
+   "bbox": [
+    45.0,
+    353.52,
+    63.0,
+    380.52
+   ],
+   "evidence_decision": "tile_only",
+   "model_confidence": 0.9
+  },
+  {
+   "id": "S099",
+   "tag": "PIT-30103",
+   "function_letters": "PIT",
+   "loop_number": "30103",
+   "symbol": "tile",
+   "status": "manual",
+   "bbox": [
+    367.32,
+    353.52,
+    385.32,
+    380.52
+   ],
+   "evidence_decision": "tile_only",
+   "model_confidence": 0.9
+  },
+  {
+   "id": "S100",
+   "tag": "PIT-30102",
+   "function_letters": "PIT",
+   "loop_number": "30102",
+   "symbol": "tile",
+   "status": "manual",
+   "bbox": [
+    689.64,
+    353.52,
+    707.64,
+    380.52
+   ],
+   "evidence_decision": "tile_only",
+   "model_confidence": 0.9
+  },
+  {
+   "id": "S101",
+   "tag": "PIT-30103",
+   "function_letters": "PIT",
+   "loop_number": "30103",
+   "symbol": "tile",
+   "status": "manual",
+   "bbox": [
+    1334.28,
+    353.52,
+    1352.28,
+    380.52
+   ],
+   "evidence_decision": "tile_only",
+   "model_confidence": 0.9
+  },
+  {
+   "id": "S102",
+   "tag": "PIT-30106",
+   "function_letters": "PIT",
+   "loop_number": "30106",
+   "symbol": "tile",
+   "status": "manual",
+   "bbox": [
+    45.0,
+    662.04,
+    63.0,
+    689.04
+   ],
+   "evidence_decision": "tile_only",
+   "model_confidence": 0.9
+  },
+  {
+   "id": "S103",
+   "tag": "PIT-30105",
+   "function_letters": "PIT",
+   "loop_number": "30105",
+   "symbol": "tile",
+   "status": "manual",
+   "bbox": [
+    367.32,
+    662.04,
+    385.32,
+    689.04
+   ],
+   "evidence_decision": "tile_only",
+   "model_confidence": 0.9
+  },
+  {
+   "id": "S104",
+   "tag": "PIT-30106",
+   "function_letters": "PIT",
+   "loop_number": "30106",
+   "symbol": "tile",
+   "status": "manual",
+   "bbox": [
+    689.64,
+    662.04,
+    707.64,
+    689.04
+   ],
+   "evidence_decision": "tile_only",
+   "model_confidence": 0.9
+  },
+  {
+   "id": "S105",
+   "tag": "PIT-30103",
+   "function_letters": "PIT",
+   "loop_number": "30103",
+   "symbol": "tile",
+   "status": "manual",
+   "bbox": [
+    1334.28,
+    662.04,
+    1352.28,
+    689.04
+   ],
+   "evidence_decision": "tile_only",
+   "model_confidence": 0.9
+  },
+  {
+   "id": "S106",
+   "tag": "PIT-30101",
+   "function_letters": "PIT",
+   "loop_number": "30101",
+   "symbol": "tile",
+   "status": "manual",
+   "bbox": [
+    1656.6,
+    662.04,
+    1674.6,
+    689.04
+   ],
+   "evidence_decision": "tile_only",
+   "model_confidence": 0.9
+  },
+  {
+   "id": "S107",
+   "tag": "PIT-30102",
+   "function_letters": "PIT",
+   "loop_number": "30102",
+   "symbol": "tile",
+   "status": "manual",
+   "bbox": [
+    1978.92,
+    662.04,
+    1996.92,
+    689.04
+   ],
+   "evidence_decision": "tile_only",
+   "model_confidence": 0.9
+  },
+  {
+   "id": "S108",
+   "tag": "PIT-30102",
+   "function_letters": "PIT",
+   "loop_number": "30102",
+   "symbol": "tile",
+   "status": "manual",
+   "bbox": [
+    45.0,
+    970.56,
+    63.0,
+    997.56
+   ],
+   "evidence_decision": "tile_only",
+   "model_confidence": 0.9
+  },
+  {
+   "id": "S109",
+   "tag": "PIT-30102",
+   "function_letters": "PIT",
+   "loop_number": "30102",
+   "symbol": "tile",
+   "status": "manual",
+   "bbox": [
+    367.32,
+    970.56,
+    385.32,
+    997.56
+   ],
+   "evidence_decision": "tile_only",
+   "model_confidence": 0.9
+  },
+  {
+   "id": "S110",
+   "tag": "PIT-30102",
+   "function_letters": "PIT",
+   "loop_number": "30102",
+   "symbol": "tile",
+   "status": "manual",
+   "bbox": [
+    689.64,
+    970.56,
+    707.64,
+    997.56
+   ],
+   "evidence_decision": "tile_only",
+   "model_confidence": 0.9
+  },
+  {
+   "id": "S111",
+   "tag": "PIT-30102",
+   "function_letters": "PIT",
+   "loop_number": "30102",
+   "symbol": "tile",
+   "status": "manual",
+   "bbox": [
+    1011.96,
+    970.56,
+    1029.96,
+    997.56
+   ],
+   "evidence_decision": "tile_only",
+   "model_confidence": 0.9
+  },
+  {
+   "id": "S112",
+   "tag": "PIT-30105",
+   "function_letters": "PIT",
+   "loop_number": "30105",
+   "symbol": "tile",
+   "status": "manual",
+   "bbox": [
+    1334.28,
+    970.56,
+    1352.28,
+    997.56
+   ],
+   "evidence_decision": "tile_only",
+   "model_confidence": 0.9
+  },
+  {
+   "id": "S113",
+   "tag": "PIT-30104",
+   "function_letters": "PIT",
+   "loop_number": "30104",
+   "symbol": "tile",
+   "status": "manual",
+   "bbox": [
+    1656.6,
+    970.56,
+    1674.6,
+    997.56
+   ],
+   "evidence_decision": "tile_only",
+   "model_confidence": 0.9
+  },
+  {
+   "id": "S114",
+   "tag": "PIT-30100",
+   "function_letters": "PIT",
+   "loop_number": "30100",
+   "symbol": "tile",
+   "status": "manual",
+   "bbox": [
+    45.0,
+    1279.08,
+    63.0,
+    1306.08
+   ],
+   "evidence_decision": "tile_only",
+   "model_confidence": 0.9
+  },
+  {
+   "id": "S115",
+   "tag": "PIT-30100",
+   "function_letters": "PIT",
+   "loop_number": "30100",
+   "symbol": "tile",
+   "status": "manual",
+   "bbox": [
+    367.32,
+    1279.08,
+    385.32,
+    1306.08
+   ],
+   "evidence_decision": "tile_only",
+   "model_confidence": 0.9
+  },
+  {
+   "id": "S116",
+   "tag": "PIT-30100",
+   "function_letters": "PIT",
+   "loop_number": "30100",
+   "symbol": "tile",
+   "status": "manual",
+   "bbox": [
+    689.64,
+    1279.08,
+    707.64,
+    1306.08
+   ],
+   "evidence_decision": "tile_only",
+   "model_confidence": 0.9
+  },
+  {
+   "id": "S117",
+   "tag": "PIT-30100",
+   "function_letters": "PIT",
+   "loop_number": "30100",
+   "symbol": "tile",
+   "status": "manual",
+   "bbox": [
+    1011.96,
+    1279.08,
+    1029.96,
+    1306.08
+   ],
+   "evidence_decision": "tile_only",
+   "model_confidence": 0.9
+  },
+  {
+   "id": "S118",
+   "tag": "PIT-30100",
+   "function_letters": "PIT",
+   "loop_number": "30100",
+   "symbol": "tile",
+   "status": "manual",
+   "bbox": [
+    1334.28,
+    1279.08,
+    1352.28,
+    1306.08
+   ],
+   "evidence_decision": "tile_only",
+   "model_confidence": 0.9
+  },
+  {
+   "id": "S119",
+   "tag": "PIT-30104",
+   "function_letters": "PIT",
+   "loop_number": "30104",
+   "symbol": "tile",
+   "status": "manual",
+   "bbox": [
+    1656.6,
+    1279.08,
+    1674.6,
+    1306.08
+   ],
+   "evidence_decision": "tile_only",
+   "model_confidence": 0.9
+  },
+  {
+   "id": "S120",
+   "tag": "PIT-30104",
+   "function_letters": "PIT",
+   "loop_number": "30104",
+   "symbol": "tile",
+   "status": "manual",
+   "bbox": [
+    1978.92,
+    1279.08,
+    1996.92,
+    1306.08
+   ],
+   "evidence_decision": "tile_only",
+   "model_confidence": 0.9
+  }
+ ],
+ "valves": [
+  {
+   "id": "V001",
+   "tag": "SDV-30101",
+   "type": "shutdown",
+   "fail_position": "FC",
+   "status": "review",
+   "bbox": [
+    90.0,
+    90.0,
+    108.0,
+    108.0
+   ]
+  },
+  {
+   "id": "V002",
+   "tag": "PSV-30101",
+   "type": "relief",
+   "fail_position": null,
+   "status": "review",
+   "bbox": [
+    180.0,
+    180.0,
+    202.5,
+    202.5
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "L001",
+   "number": "24\"-PT-20-30100-BC01",
+   "size": "10\"",
+   "service": "PT",
+   "spec": "BC01",
+   "status": "review",
+   "bbox": [
+    2231.94,
+    148.0,
+    2277.7,
+    155.04
+   ]
+  },
+  {
+   "id": "L002",
+   "number": "21\"-PT-20-30103-BC01",
+   "size": "10\"",
+   "service": "PT",
+   "spec": "BC01",
+   "status": "review",
+   "bbox": [
+    2113.92,
+    533.52,
+    2203.92,
+    547.02
+   ]
+  },
+  {
+   "id": "L003",
+   "number": "20\"-PT-20-30100-BC01",
+   "size": "10\"",
+   "service": "PT",
+   "spec": "BC01",
+   "status": "review",
+   "bbox": [
+    2113.92,
+    842.04,
+    2203.92,
+    855.54
+   ]
+  },
+  {
+   "id": "L004",
+   "number": "12\"-PT-20-30106-BC01",
+   "size": "10\"",
+   "service": "PT",
+   "spec": "BC01",
+   "status": "review",
+   "bbox": [
+    2211.33,
+    1195.49,
+    2298.3,
+    1204.41
+   ]
+  },
+  {
+   "id": "L005",
+   "number": "11\"-PT-20-30100-BC01",
+   "size": "10\"",
+   "service": "PT",
+   "spec": "BC01",
+   "status": "review",
+   "bbox": [
+    2224.5,
+    1205.69,
+    2285.29,
+    1214.61
+   ]
+  },
+  {
+   "id": "L006",
+   "number": "14\"-PT-20-30100-BC01",
+   "size": "10\"",
+   "service": "PT",
+   "spec": "BC01",
+   "status": "review",
+   "bbox": [
+    2205.03,
+    1230.33,
+    2289.7,
+    1236.79
+   ]
+  },
+  {
+   "id": "L007",
+   "number": "22\"-PT-20-30103-BC01",
+   "size": "10\"",
+   "service": "PT",
+   "spec": "BC01",
+   "status": "review",
+   "bbox": [
+    134.54,
+    1381.43,
+    203.2,
+    1388.76
+   ]
+  },
+  {
+   "id": "L008",
+   "number": "29\"-PT-20-30100-BC01",
+   "size": "10\"",
+   "service": "PT",
+   "spec": "BC01",
+   "status": "review",
+   "bbox": [
+    134.85,
+    1411.03,
+    178.6,
+    1418.12
+   ]
+  },
+  {
+   "id": "L009",
+   "number": "25\"-PT-20-30100-BC01",
+   "size": "10\"",
+   "service": "PT",
+   "spec": "BC01",
+   "status": "review",
+   "bbox": [
+    135.01,
+    1455.13,
+    274.92,
+    1464.42
+   ]
+  },
+  {
+   "id": "L010",
+   "number": "17\"-PT-20-30100-BC01",
+   "size": "10\"",
+   "service": "PT",
+   "spec": "BC01",
+   "status": "review",
+   "bbox": [
+    1791.6,
+    1459.08,
+    1881.6,
+    1472.58
+   ]
+  },
+  {
+   "id": "L011",
+   "number": "29\"-PT-20-30103-BC01",
+   "size": "10\"",
+   "service": "PT",
+   "spec": "BC01",
+   "status": "review",
+   "bbox": [
+    135.01,
+    1469.87,
+    276.57,
+    1479.16
+   ]
+  },
+  {
+   "id": "L012",
+   "number": "22\"-PT-20-30106-BC01",
+   "size": "10\"",
+   "service": "PT",
+   "spec": "BC01",
+   "status": "review",
+   "bbox": [
+    134.86,
+    1558.32,
+    242.46,
+    1567.61
+   ]
+  },
+  {
+   "id": "L013",
+   "number": "15\"-PT-20-30106-BC01",
+   "size": "10\"",
+   "service": "PT",
+   "spec": "BC01",
+   "status": "review",
+   "bbox": [
+    1718.49,
+    1575.16,
+    1919.87,
+    1582.79
+   ]
+  }
+ ],
+ "equipment": [
+  {
+   "id": "E001",
+   "tag": "20VA301",
+   "description": "HP separator",
+   "status": "review",
+   "bbox": [
+    135.0,
+    135.0,
+    225.0,
+    202.5
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "title": "Equipment list",
+   "headers": [
+    "Tag",
+    "Description"
+   ],
+   "rows": [
+    [
+     "20VA301",
+     "HP separator"
+    ],
+    [
+     "20VA999",
+     "Other"
+    ]
+   ],
+   "notes": null,
+   "bbox": [
+    22.5,
+    22.5,
+    2068.92,
+    1324.08
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "severity": "warning",
+   "message": "20VA999 is in the equipment table but was not found on the drawing."
+  },
+  {
+   "severity": "warning",
+   "message": "47 instrument rows share a tag with another row."
+  },
+  {
+   "severity": "warning",
+   "message": "5 instruments are read differently by the close crop and the sheet tile."
+  },
+  {
+   "severity": "info",
+   "message": "30 instruments were found only by the sheet-tile read (no matching geometry symbol)."
+  },
+  {
+   "severity": "info",
+   "message": "57 instruments need manual verification."
+  }
+ ],
+ "coverage_complete": true,
+ "edited_first": {
+  "tag": "FT-100",
+  "status": "edited",
+  "review": "edited"
+ },
+ "xlsx_ok": true
+}
